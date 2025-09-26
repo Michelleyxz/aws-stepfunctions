@@ -1,2 +1,2 @@
 # aws-stepfunctions
-Este laboratório tem como objetivo consolidar os workflows automatizados com AWS Step Functions. O entregável é um repositório organizado contendo anotações, exemplos práticos e insights adquiridos durante a prática, servindo como material de apoio para os estudos e para futuras implementações.
+Este projeto tem como objetivo demonstrar a criação de um workflow automatizado com AWS Step Functions integrado a funções AWS Lambda, mostrando como orquestrar etapas de validação, processamento e finalização de forma escalável e confiável.
